@@ -1,1 +1,3 @@
-1
+<div style="color:green">
+    Markdown inline css styles
+</div>
