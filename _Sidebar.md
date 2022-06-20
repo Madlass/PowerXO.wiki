@@ -1,6 +1,6 @@
 ## DevPortal
 <details>
-  <summary>Dev portal</summary>
+  <summary><b>Dev portal</b></summary>
 
   * [[test1]]
   * [[test2]]
